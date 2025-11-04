@@ -1,0 +1,16 @@
+bin/
+out/
+
+# IDE files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+
+# OS junk
+*.log
+*.tmp
+Thumbs.db
+.DS_Store
